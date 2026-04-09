@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "kategoriya": "Yo'l belgilari",
+    "savol": "Svetaforning sariq chirog'i nimani anglatadi?",
+    "variantlar": ["To'xtash", "Harakatlanish", "Tayyorlanish", "Tezlikni oshirish"],
+    "javob": 2,
+    "izoh": "Sariq chiroq harakatlanishga tayyorlanish kerakligini bildiradi.",
+    "qiyinlik": "oson"
+  },
+  {
+    "id": 2,
+    "kategoriya": "Harakatlanish qoidalari",
+    "savol": "Avtomobil yo'lida burilish uchun qaysi qatordan burilish kerak?",
+    "variantlar": ["Chap chetki", "O'ng chetki", "O'rtadagi", "Ixtiyoriy"],
+    "javob": 0,
+    "izoh": "Chapga burilish uchun eng chap qatordan burilish kerak.",
+    "qiyinlik": "oson"
+  },
+  {
+    "id": 3,
+    "kategoriya": "Tezlik cheklovlari",
+    "savol": "Aholi yashash joylarida maksimal tezlik qancha?",
+    "variantlar": ["50 km/soat", "60 km/soat", "70 km/soat", "40 km/soat"],
+    "javob": 1,
+    "izoh": "Aholi yashash joylarida maksimal tezlik 60 km/soat.",
+    "qiyinlik": "oson"
+  },
+  {
+    "id": 4,
+    "kategoriya": "Birinchi yordam",
+    "savol": "Jabrlangan nafas olmayotgan bo'lsa, birinchi navbatda nima qilish kerak?",
+    "variantlar": ["Tez yordam chaqirish", "Sun'iy nafas", "Yurak massaji", "Og'zini tozalash"],
+    "javob": 2,
+    "izoh": "Nafas yo'qligida avvalo yurak massajini boshlash kerak.",
+    "qiyinlik": "qiyin"
+  },
+  {
+    "id": 5,
+    "kategoriya": "Yo'l belgilari",
+    "savol": "\"To'xtash taqiqlanadi\" belgisi qanday ko'rinishda?",
+    "variantlar": ["Qizil doira, ko'k fon", "Qizil aylana, ko'k fon, qizil X", "Qizil doira, oq fon", "Ko'k doira, qizil chegara"],
+    "javob": 1,
+    "izoh": "\"To'xtash taqiqlanadi\" - qizil aylana, ko'k fon va qizil X harfi.",
+    "qiyinlik": "orta"
+  }
+]
